@@ -4,7 +4,7 @@
 * [Play-2](#play-2)
 
 ## Play 1 
-**Understand what people need**
+_Understand what people need_
 
 |Checklist | FEi's Approach 
 ----| --- 
@@ -17,7 +17,7 @@ Create a prioritized list of tasks the user is trying to accomplish, also known 
 As the digital service is being built, regularly test it with potential users to ensure it meets people’s needs |Periodic demos were conducted over a period of time with potential users and feedback was used to enhance the vendor challenge prototype.  Incremental functional testing was also performed to prepare for the demos.
 
 ## Play 2 
-**Address the whole experience, from start to finish**
+_Address the whole experience, from start to finish_
 
 |Checklist | FEi's Approach 
 ----| --- 
