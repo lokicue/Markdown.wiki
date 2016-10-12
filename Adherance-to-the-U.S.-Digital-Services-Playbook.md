@@ -1,9 +1,10 @@
 
 # U.S. Digital Services Playbook
 * [Play-1](#Play 1)
-* [Play-2](#Play 2)
+* [Play-2](#Play2)
 
-## Play 1 : Understand what people need
+## Play 1 : 
+Understand what people need
 
 |Checklist | FEi's Approach 
 ----| --- 
@@ -15,7 +16,8 @@ Share findings with the team and agency leadership | The findings were shared re
 Create a prioritized list of tasks the user is trying to accomplish, also known as "user stories" | We developed the initial user stories based on the task provided in the RFP as the Minimum Viable Product (MVP).  We then developed additional user stories based on the input from the social workers during the bidders conference.  Finally, we added more user stories and enhanced existing stories based on feedback from the SME interviews and survey responses.  User stories are provided within the prioritized product backlog and are maintained by the product owner.
 As the digital service is being built, regularly test it with potential users to ensure it meets people’s needs |Periodic demos were conducted over a period of time with potential users and feedback was used to enhance the vendor challenge prototype.  Incremental functional testing was also performed to prepare for the demos.
 
-## Play 2 : Address the whole experience, from start to finish
+## Play2 
+Address the whole experience, from start to finish
 
 |Checklist | FEi's Approach 
 ----| --- 
