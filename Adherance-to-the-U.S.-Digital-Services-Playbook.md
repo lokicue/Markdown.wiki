@@ -1,13 +1,10 @@
 
 # U.S. Digital Services Playbook
-* [Play-1](#Play 1)
-* [Play-2](#Play2)
-***
+* [Play-1](#Play-1)
+* [Play-2](#play-2)
 
-* [Play 2](#play-2)
-
-## Play 1 : 
-Understand what people need
+## Play 1 
+"Understand what people need"
 
 |Checklist | FEi's Approach 
 ----| --- 
